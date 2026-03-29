@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+*.dll
+*.lib
+
+# Virtual environments (globally)
+**/deblur_env/
+**/venv/
+**/ENV/
+**/.env/
+
+# Pytest and logging
+**/.pytest_cache/
+test_out.txt
+**/runs/
+**/checkpoints/
+
+# Data folders (globally)
+**/data/
+# But keep scripts in data/
+!**/data/*.py
+
+# Model weights
+# Exclude the 103MB oversized model
+**/models/deblur_net.pt
+# Keep small ones
+!**/models/yolov8n.pt
+!**/models/kernels/psf_subspace.npy
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project history artifacts
+.gemini/
+.brain/
+implementation_plan.md
+task.md
+walkthrough.md

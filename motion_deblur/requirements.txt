@@ -1,0 +1,40 @@
+# ── Core Deep Learning ─────────────────────────────────────────────────────
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# ── Computer Vision ────────────────────────────────────────────────────────
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# ── Detection ──────────────────────────────────────────────────────────────
+ultralytics>=8.0.200        # YOLOv8n
+
+# ── Scientific Computing ───────────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# ── Visualisation & Dashboard ──────────────────────────────────────────────
+streamlit>=1.28.0
+matplotlib>=3.7.0
+plotly>=5.17.0
+
+# ── Training Utilities ─────────────────────────────────────────────────────
+tensorboard>=2.14.0
+tqdm>=4.66.0
+
+# ── Data & IO ─────────────────────────────────────────────────────────────
+pandas>=2.0.0
+PyYAML>=6.0
+requests>=2.31.0
+gdown>=4.7.0                # dataset download helper
+
+# ── Inference Optimisation (optional, requires CUDA 11.8) ─────────────────
+# tensorrt>=8.6.0           # uncomment for TensorRT export
+# torch-tensorrt>=1.4.0
+
+# ── Testing ───────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
